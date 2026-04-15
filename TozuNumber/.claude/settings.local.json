@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__pencil__get_editor_state",
+      "Bash(xcodebuild -project TozuNumber.xcodeproj -scheme TozuNumber -configuration Debug -destination 'platform=iOS Simulator,name=iPhone 16' build)",
+      "Bash(ls /Users/hades/Desktop/Code/26/04/0414-4/TozuNumber/*.xcodeproj)",
+      "Bash(ls /Users/hades/Desktop/Code/26/04/0414-4/TozuNumber/*.xcworkspace)",
+      "Bash(xcrun simctl *)",
+      "Bash(xcodebuild -project TozuNumber.xcodeproj -scheme TozuNumber -configuration Debug -destination 'platform=iOS Simulator,name=iPhone 16 Pro' build)",
+      "Bash(wc -l /Users/hades/Desktop/Code/26/04/0414-4/TozuNumber/TozuNumber/Stagecraft/*.swift)"
+    ]
+  }
+}
